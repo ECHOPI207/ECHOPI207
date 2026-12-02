@@ -21,19 +21,19 @@
 
 **[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **271 automated verification checks pass.**
 
-| Project | Verified headline |
-|---|---|
-| **Clinical Genomics FHIR Pipeline** | 21 ClinVar variants annotated live by VEP → validated FHIR Genomics bundle → 3 high CDS alerts |
-| **Production RNA-seq Pipeline** | Nextflow 21/21 tasks, full-depth ENA yeast data; 11 DE genes = the phosphate regulon |
-| **TCGA-BRCA Multi-Omics** | 195 tumors + 50 normals (GDC); 6,848 DE genes; survival honestly underpowered |
-| **Readmission Prediction** | Patient-level split; gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38% of readmissions; fairness-audited |
-| **Clinical NLP** | 4,966 notes; de-identification F1 0.917; RxNorm-validated medication extraction |
-| **HL7 → FHIR → OMOP Engine** | 773 messages reconciled exactly across three standards; 99.24% concept coverage |
-| **FHIR R4 Data Pipeline** | 3,591 resources validated (96.6% Observations valid); ICU alarms → DetectedIssue bundle, round-trip verified |
-| **Diabetes Readmission Analytics** | 99,340 encounters; each prior stay OR 1.31; transfers OR 2.67; two-field follow-up list |
-| **Hospital KPI Dashboard** | Working 3-page dashboard; ED 154.8/1,000 pt-yrs; top 5 patients = 50.9% of readmissions |
-| **Operations & Quality Intelligence** | Funnel plots + SPC + simulation: +20% demand needs +150 beds |
-| **Clinical Database & SQL Analytics** | 53,346 encounters; SQL ↔ Python cross-check exact; 15 queries + index optimization |
+| Project | Verified headline | Code |
+|---|---|---|
+| **Hospital KPI Dashboard** | Working 3-page dashboard; ED 154.8/1,000 pt-yrs; top 5 patients = 50.9% of readmissions | [repo](https://github.com/ECHOPI207/hospital-kpi-dashboard) |
+| **Diabetes Readmission Analytics** | 99,340 encounters; each prior stay OR 1.31; transfers OR 2.67; two-field follow-up list | [repo](https://github.com/ECHOPI207/diabetes-readmission-analytics) |
+| **Readmission Prediction & Audit** | Patient-level split; gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38%; fairness-audited | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
+| **Clinical Database & SQL Analytics** | 53,346 encounters · 299,255 observations; SQL ↔ Python cross-check exact; 15 queries + index optimization | [repo](https://github.com/ECHOPI207/clinical-database-sql) |
+| **FHIR R4 Data Pipeline** | 3,591 resources validated (96.6% Observations valid); ICU alarms → DetectedIssue bundle, round-trip verified | [repo](https://github.com/ECHOPI207/fhir-r4-data-pipeline) |
+| **Operations & Quality Intelligence** | Funnel plots + SPC + simulation: +20% demand needs +150 beds | [repo](https://github.com/ECHOPI207/hospital-operations-quality) |
+| **Clinical NLP** | 4,966 notes; de-identification F1 0.917; RxNorm-validated medication extraction | [repo](https://github.com/ECHOPI207/clinical-nlp-deidentification) |
+| **HL7 → FHIR → OMOP Engine** | 773 messages reconciled exactly across three standards; 99.24% concept coverage | [repo](https://github.com/ECHOPI207/hl7-fhir-omop-engine) |
+| **Clinical Genomics FHIR Pipeline** | 21 ClinVar variants annotated live by VEP → validated FHIR Genomics bundle → 3 high CDS alerts | [repo](https://github.com/ECHOPI207/clinical-genomics-fhir-pipeline) |
+| **TCGA-BRCA Multi-Omics** | 195 tumors + 50 normals (GDC); 6,848 DE genes; survival honestly underpowered | [repo](https://github.com/ECHOPI207/tcga-brca-multiomics) |
+| **Production RNA-seq Pipeline** | Nextflow 21/21 tasks, full-depth ENA yeast data; 11 DE genes = the phosphate regulon | [repo](https://github.com/ECHOPI207/nextflow-rnaseq-yeast) |
 
 **Also on GitHub:** [NutriAware](https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform) (AI malnutrition platform) · [StarVac](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) (PIC medical-device prototype) · in progress: [VT-CARE-AP](https://github.com/ECHOPI207/vt-care-ap), [AMP Discovery via RL](https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL)
 
