@@ -9,8 +9,8 @@
 <a href="https://flowcv.com/resume/ce759dksvs06" target="_blank">
   <img src="https://img.shields.io/badge/My%20CV-107C41?style=for-the-badge&logo=googledocs&logoColor=white" alt="My CV" />
 </a>
-<a href="https://www.canva.com/design/DAGbmZMuFUg/FLVq3AoKKEC8KVFwACpDnA/view" target="_blank">
-  <img src="https://img.shields.io/badge/My%20Portfolio-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="My Portfolio" />
+<a href="https://echopi207.github.io/biomedical-informatics-portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/My%20Portfolio-2dd4bf?style=for-the-badge&logo=githubpages&logoColor=black" alt="My Portfolio" />
 </a>
 <a href="https://buttercup-saver-245.notion.site/Mohamed-Mostafa-ECHO-s-Space-bcc478a7e11543c99303f650f0767004" target="_blank">
   <img src="https://img.shields.io/badge/Knowledge%20Hub-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Knowledge Hub" />
@@ -50,6 +50,30 @@
 - 💼 **Current Role:** Freelance Data Analyst specializing in Healthcare Analytics
 - 🌱 **Currently Learning:** Advanced Computer Vision & Deep Learning in Medical Imaging
 - 🎯 **Career Goal:** Bridging bioinformatics research with clinical applications using AI
+
+---
+
+---
+
+### 🧬 Portfolio — Clinical Genomics & Hospital Data Systems
+
+**[🌐 echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — eleven executed projects; every number reproducible, assumptions labelled, null findings reported. **271 automated verification checks pass.**
+
+| # | Project | Verified headline |
+|---|---|---|
+| **P1** | Clinical Genomics FHIR Pipeline | 21 ClinVar variants annotated live by VEP → validated FHIR Genomics bundle → 3 high CDS alerts |
+| **P4** | Production RNA-seq Pipeline | Nextflow 21/21 tasks, full-depth ENA yeast data; 11 DE genes = the phosphate regulon |
+| **P5** | TCGA-BRCA Multi-Omics | 195 tumors + 50 normals (GDC); 6,848 DE genes; survival honestly underpowered |
+| **P2** | Readmission Prediction | Patient-level split, calibrated XGBoost AUC 0.642, SHAP + fairness audit |
+| **P11** | Clinical NLP | 4,966 notes; de-identification F1 0.917; RxNorm-validated medication extraction |
+| **P3** | HL7 → FHIR → OMOP Engine | 773 messages reconciled exactly across three standards; 99.24% concept coverage |
+| **P8** | FHIR Mini-Demo | Live HAPI run: 1,711 LOINC observations; sandbox artifacts flagged |
+| **P9** | Diabetes Readmission Dashboard | 99,343 eligible encounters; 11.39% readmission; prior visits OR 3.34 |
+| **P10** | Hospital KPI Dashboard | 100,000 admissions; exact daily census; full Power BI model, 16 DAX measures |
+| **P6** | Operations & Quality Intelligence | Funnel plots + SPC + simulation: +20% demand needs +150 beds |
+| **P7** | SQL Patient Database | 8-table EHR schema; deterministic rebuild; every DQ check at zero |
+
+📄 One-pager: [portfolio PDF](https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/one_pager.pdf) · Full case studies on the site.
 
 ---
 
