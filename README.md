@@ -48,14 +48,6 @@ Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 p
 
 ---
 
-## 🐍 Contribution snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/ECHOPI207/ECHOPI207/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
-</div>
-
----
-
 ## 📊 GitHub activity
 
 <div align="center">
