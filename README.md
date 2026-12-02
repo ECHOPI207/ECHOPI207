@@ -56,9 +56,7 @@ Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 p
 
 <img src="https://streak-stats.demolab.com?user=ECHOPI207&theme=tokyonight&hide_border=true&background=0d0a1f&ring=8b5cf6&fire=ff5c39&currStreakLabel=2dd4bf" alt="GitHub streak"/>
 
-<img width="100%" src="assets/activity.svg" alt="Contribution activity"/>
 
-<img width="100%" src="assets/langs.svg" alt="Top languages"/>
 
 </div>
 
