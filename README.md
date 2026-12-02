@@ -52,11 +52,11 @@ Clinical Genomics &amp; Hospital Data Systems — Cairo, Egypt</p>
 
 ## Skills
 
-**Interoperability** — HL7 v2 · FHIR R4 (incl. Genomics Reporting) · OMOP CDM · LOINC / ICD-10 / RxNorm
-**Genomics & structural bioinformatics** — Nextflow · Salmon · DESeq2 · VEP · ClinVar · GDC/TCGA · AlphaFold · MEGA11
-**Clinical ML** — calibrated prediction · SHAP · fairness auditing · clinical NLP & de-identification
-**Hospital operations** — Power BI + DAX · KPI design · funnel plots · SPC · capacity simulation
-**Data engineering** — SQL modeling · Python pipelines · star schemas · data-quality frameworks
+- **Interoperability** — HL7 v2 · FHIR R4 (incl. Genomics Reporting) · OMOP CDM · LOINC / ICD-10 / RxNorm
+- **Genomics & structural bioinformatics** — Nextflow · Salmon · DESeq2 · VEP · ClinVar · GDC/TCGA · AlphaFold · MEGA11
+- **Clinical ML** — calibrated prediction · SHAP · fairness auditing · clinical NLP & de-identification
+- **Hospital operations** — Power BI + DAX · KPI design · funnel plots · SPC · capacity simulation
+- **Data engineering** — SQL modeling · Python pipelines · star schemas · data-quality frameworks
 
 ---
 
