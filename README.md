@@ -1,7 +1,7 @@
 <h1 align="center">Mohamed Mostafa Mohamed</h1>
 
 <p align="center"><b>Biomedical Informatics Assistant Lecturer &amp; Data Analyst</b><br>
-Clinical Genomics &amp; Hospital Data Systems — Cairo, Egypt</p>
+Clinical Genomics &amp; Hospital Data Systems — Giza, Egypt</p>
 
 <p align="center">
 <a href="https://echopi207.github.io/biomedical-informatics-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-5e17eb?style=for-the-badge" alt="Portfolio"></a>
@@ -30,23 +30,27 @@ Clinical Genomics &amp; Hospital Data Systems — Cairo, Egypt</p>
 | **Operations & Quality Intelligence** | Funnel plots + SPC + simulation: +20% demand needs +150 beds |
 | **SQL Patient Database** | 8-table EHR schema; deterministic rebuild; every DQ check at zero |
 
+**Data analytics foundations** (earlier work): Customer Churn Analysis · Sales Performance Report · Data Professional Survey (630 respondents) · Employee Turnover Analysis (1,470 employees, 16.12% attrition).
+
 **Also on GitHub:** [NutriAware](https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform) (AI malnutrition platform) · [StarVac](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) (PIC medical-device prototype) · in progress: [VT-CARE-AP](https://github.com/ECHOPI207/vt-care-ap), [AMP Discovery via RL](https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL)
 
 ---
 
-## Research — Master's thesis
+## Publication
 
-**Integration of Proteomics and Bioinformatics in Traumatic Brain Injury Biomarker Discovery** — structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 phylogenetics, domain annotation, secondary-structure prediction, AlphaFold/I-TASSER 3D modeling evaluated by RMSD/TM-score/QMEAN, motif and PTM analysis. AlphaFold ranked best across all three biomarkers (TM-scores > 0.99). Manuscript prepared for journal submission.
+Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. **Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery.** *BioTechnologia* 2025;106(2):123–150. [DOI 10.5114/bta/202470](https://doi.org/10.5114/bta/202470) — indexed in PubMed Central.
+
+Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 phylogenetics, domain annotation, secondary-structure prediction, AlphaFold/I-TASSER 3D modeling evaluated by RMSD/TM-score/QMEAN, motif and PTM analysis. AlphaFold ranked best across all three biomarkers (TM-scores > 0.99). Curated analysis data: [tbi-biomarker-structural-bioinformatics](https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics).
 
 ---
 
 ## Journey
 
-- **2019** — B.Sc. Applied Medical Sciences (Biomedical Equipment)
-- **2023–2025** — Teaching Assistant, October 6 University & Al-Ryada University
-- **2024** — AI Career Internship; Data Analyst Intern
-- **2025** — M.Sc. Bioinformatics (TBI biomarker thesis)
-- **Now** — Biomedical Informatics: genomics pipelines, FHIR interoperability, clinical ML, hospital operations
+- **2019** — B.Sc. Medical Sciences, Biomedical Equipment — Excellent with Honors (3.89/4.00), October 6 University
+- **2019–2024** — Demonstrator, October 6 University (Medical Informatics, Biostatistics, AI/Python)
+- **2024–2025** — Teaching Assistant, Faculty of CS & AI, Al-Ryada University (RST)
+- **2025** — M.Sc. Genetic Engineering & Biotechnology — Bioinformatics (Databases), University of Sadat City; TBI paper published
+- **Now** — Second M.Sc. in Medical Informatics (thesis: VT-CARE-AP ICU alarm prioritization with FHIR reporting) + PhD studies; Health Informatics instructor
 
 ---
 
@@ -62,10 +66,11 @@ Clinical Genomics &amp; Hospital Data Systems — Cairo, Egypt</p>
 
 ## Certifications
 
-- Digital Egypt Pioneers (DEPI) — Data Analytics Track
-- Data Analytics Nanodegree — ALX Africa
-- Python for Data Science — ALX Africa
+- Medical Informatics & Technology — Al-Azhar University with Linnaeus University (Erasmus+), 2022
+- Digital Egypt Pioneers (DEPI) — Data Analytics, 2024–2025
+- Data Analytics Programme — ALX, 2025
 - HCIA-AI V4.0 — Huawei ICT Academy
+- Total Quality Management — Ain Shams University; ISO 9001:2015 & ISO 45001:2018
 
 ---
 
