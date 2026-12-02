@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228">
+<rect width="1200" height="228" rx="18" fill="#0d0a1f"/>
+<text x="30" y="24" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#8b5cf6">Top languages</text><text x="30" y="49" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">TypeScript</text>
+<rect x="160" y="34" width="0" height="17" rx="8" fill="#3178c6"><animate attributeName="width" values="0;718" dur="1s" begin="0.00s" fill="freeze"/></rect>
+<text x="888" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">94.4%</text><text x="30" y="79" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">HTML</text>
+<rect x="160" y="64" width="0" height="17" rx="8" fill="#e34c26"><animate attributeName="width" values="0;16" dur="1s" begin="0.15s" fill="freeze"/></rect>
+<text x="186" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">2.1%</text><text x="30" y="109" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">JavaScript</text>
+<rect x="160" y="94" width="0" height="17" rx="8" fill="#f1e05a"><animate attributeName="width" values="0;14" dur="1s" begin="0.30s" fill="freeze"/></rect>
+<text x="184" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">1.8%</text><text x="30" y="139" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">Python</text>
+<rect x="160" y="124" width="0" height="17" rx="8" fill="#3572A5"><animate attributeName="width" values="0;14" dur="1s" begin="0.45s" fill="freeze"/></rect>
+<text x="184" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">1.0%</text><text x="30" y="169" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">CSS</text>
+<rect x="160" y="154" width="0" height="17" rx="8" fill="#a074c4"><animate attributeName="width" values="0;14" dur="1s" begin="0.60s" fill="freeze"/></rect>
+<text x="184" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">0.4%</text><text x="30" y="199" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#f2efff">C</text>
+<rect x="160" y="184" width="0" height="17" rx="8" fill="#8b949e"><animate attributeName="width" values="0;14" dur="1s" begin="0.75s" fill="freeze"/></rect>
+<text x="184" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a49bc9">0.2%</text></svg>

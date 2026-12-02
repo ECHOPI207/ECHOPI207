@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5e17eb,50:8b5cf6,100:2dd4bf&height=190&section=header&text=Mohamed%20Mostafa&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Biomedical%20Informatics%20%C2%B7%20Clinical%20Genomics%20%26%20Hospital%20Data%20Systems&descSize=17&descAlignY=58&animation=fadeIn" alt="Mohamed Mostafa"/>
+<img width="100%" src="assets/header.svg" alt="Mohamed Mostafa — animated DNA helix"/>
 
 <div align="center">
 
@@ -52,12 +52,13 @@ Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 p
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ECHOPI207&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0a1f&title_color=8b5cf6&icon_color=2dd4bf&text_color=f2efff" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ECHOPI207&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0a1f&title_color=8b5cf6&text_color=f2efff" alt="Top languages"/>
+<img width="100%" src="assets/stats.svg" alt="GitHub stats"/>
 
 <img src="https://streak-stats.demolab.com?user=ECHOPI207&theme=tokyonight&hide_border=true&background=0d0a1f&ring=8b5cf6&fire=ff5c39&currStreakLabel=2dd4bf" alt="GitHub streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ECHOPI207&bg_color=0d0a1f&color=8b5cf6&line=2dd4bf&point=e8c15a&area=true&hide_border=true" alt="Activity graph"/>
+<img width="100%" src="assets/activity.svg" alt="Contribution activity"/>
+
+<img width="100%" src="assets/langs.svg" alt="Top languages"/>
 
 </div>
 
@@ -103,6 +104,6 @@ Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 p
 
 [Knowledge Hub (Notion)](https://buttercup-saver-245.notion.site/Mohamed-Mostafa-ECHO-s-Space-bcc478a7e11543c99303f650f0767004) · [Telegram](https://t.me/ECHO_PI) · [Facebook](https://www.facebook.com/NetimPI)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:8b5cf6,100:5e17eb&height=110&section=footer&animation=fadeIn" alt="footer"/>
+<img width="100%" src="assets/header.svg" alt="Mohamed Mostafa"/>
 
 </div>

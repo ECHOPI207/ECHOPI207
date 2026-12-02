@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+<rect width="1200" height="140" rx="18" fill="#0d0a1f"/><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.0s" fill="freeze"/>
+<rect x="30" y="24" width="255" height="92" rx="14" fill="#171233" stroke="#241d47"/>
+<text x="157" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">10</text>
+<text x="157" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a49bc9">Public repos</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.2s" fill="freeze"/>
+<rect x="315" y="24" width="255" height="92" rx="14" fill="#171233" stroke="#241d47"/>
+<text x="442" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">103</text>
+<text x="442" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a49bc9">Contributions · last year</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.4s" fill="freeze"/>
+<rect x="600" y="24" width="255" height="92" rx="14" fill="#171233" stroke="#241d47"/>
+<text x="727" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">11</text>
+<text x="727" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a49bc9">Executed projects</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.6s" fill="freeze"/>
+<rect x="885" y="24" width="255" height="92" rx="14" fill="#171233" stroke="#241d47"/>
+<text x="1012" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">1</text>
+<text x="1012" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a49bc9">Peer-reviewed paper</text></g></svg>
