@@ -77,6 +77,13 @@
 
 ---
 
+**Also on GitHub:**
+- 🥗 [NutriAware — Malnutrition Intelligence Platform](https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform) — AI malnutrition assessment, consultations and role-based care (React · TypeScript · Firebase)
+- 🩺 [StarVac — Vacuum Therapy System](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) — PIC-controlled medical device prototype: firmware, PCB schematics, real hardware
+- 🔬 In progress: [VT-CARE-AP](https://github.com/ECHOPI207/vt-care-ap) (ICU VT-alarm evaluation with FHIR R4 outputs) · [Antimicrobial Peptide Discovery via RL](https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL)
+
+---
+
 #### 🛠️ Top Technical Skills
 
 <p align="center">
