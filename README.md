@@ -7,7 +7,7 @@
 **Biomedical Informatics Assistant Lecturer & Data Analyst** · Giza, Egypt
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-5e17eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/)
-[![CV](https://img.shields.io/badge/CV-Download-107C41?style=for-the-badge&logo=microsoftword&logoColor=white)](https://flowcv.com/resume/ce759dksvs06)
+[![CV](https://img.shields.io/badge/CV-Download-107C41?style=for-the-badge&logo=microsoftword&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Mohamed_Mostafa_CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mostafa-mohamed)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mohamed.Mostafa.req@gmail.com)
 [![Paper](https://img.shields.io/badge/Paper-BioTechnologia_2025-2dd4bf?style=for-the-badge&logo=googlescholar&logoColor=white)](https://doi.org/10.5114/bta/202470)
