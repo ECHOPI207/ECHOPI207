@@ -11,6 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mostafa-mohamed)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mohamed.Mostafa.req@gmail.com)
 [![Paper](https://img.shields.io/badge/Paper-BioTechnologia_2025-2dd4bf?style=for-the-badge&logo=googlescholar&logoColor=white)](https://doi.org/10.5114/bta/202470)
+[![Knowledge Hub](https://img.shields.io/badge/Knowledge_Hub-Notion-ffffff?style=for-the-badge&logo=notion&logoColor=black)](https://buttercup-saver-245.notion.site/Mohamed-Mostafa-ECHO-s-Space-bcc478a7e11543c99303f650f0767004)
 
 </div>
 
