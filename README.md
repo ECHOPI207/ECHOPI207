@@ -14,7 +14,7 @@ Clinical Genomics &amp; Hospital Data Systems — Giza, Egypt</p>
 
 ## Portfolio — 11 executed projects
 
-**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible from the project folders; assumptions labelled, null findings reported. **271 automated verification checks pass.**
+**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)**
 
 | Project | Verified headline |
 |---|---|
