@@ -19,7 +19,7 @@
 
 ## 🧬 Portfolio — 11 executed projects
 
-**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **184 automated tests pass across the project repositories.**
+**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **185 automated tests pass across the project repositories.**
 
 | Project | Verified headline | Code |
 |---|---|---|
