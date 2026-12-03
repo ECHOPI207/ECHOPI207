@@ -17,9 +17,9 @@
 
 ---
 
-## 🧬 Portfolio — 11 executed projects
+## 🧬 Portfolio — 12 executed projects
 
-**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **185 automated tests pass across the project repositories.**
+**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **211 automated tests pass across the project repositories.**
 
 | Project | Verified headline | Code |
 |---|---|---|
@@ -34,6 +34,7 @@
 | **Clinical Genomics FHIR Pipeline** | 21 ClinVar variants annotated live by VEP → validated FHIR Genomics bundle → 3 high CDS alerts | [repo](https://github.com/ECHOPI207/clinical-genomics-fhir-pipeline) |
 | **TCGA-BRCA Multi-Omics** | 195 tumors + 50 normals (GDC); 6,848 DE genes; survival honestly underpowered | [repo](https://github.com/ECHOPI207/tcga-brca-multiomics) |
 | **Production RNA-seq Pipeline** | Nextflow 21/21 tasks, full-depth ENA yeast data; 11 DE genes = the phosphate regulon | [repo](https://github.com/ECHOPI207/nextflow-rnaseq-yeast) |
+| **TBI Biomarker Structural Reanalysis** | Published study reproduced in code: 447 models rescored, 44 claims audited, GFAP burial reframed; ESMFold TM 0.974/0.955/0.481 | [repo](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis) |
 
 **Also on GitHub:** [NutriAware](https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform) (AI malnutrition platform) · [StarVac](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) (PIC medical-device prototype) · in progress: [VT-CARE-AP](https://github.com/ECHOPI207/vt-care-ap), [AMP Discovery via RL](https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL)
 
