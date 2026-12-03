@@ -19,7 +19,7 @@
 
 ## 🧬 Portfolio — 11 executed projects
 
-**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **271 automated verification checks pass.**
+**[echopi207.github.io/biomedical-informatics-portfolio](https://echopi207.github.io/biomedical-informatics-portfolio/)** — every number reproducible; assumptions labelled, null findings reported. **184 automated tests pass across the project repositories.**
 
 | Project | Verified headline | Code |
 |---|---|---|
@@ -37,7 +37,6 @@
 
 **Also on GitHub:** [NutriAware](https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform) (AI malnutrition platform) · [StarVac](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) (PIC medical-device prototype) · in progress: [VT-CARE-AP](https://github.com/ECHOPI207/vt-care-ap), [AMP Discovery via RL](https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL)
 
-**Data analytics foundations:** Customer Churn Analysis · Sales Performance Report · Data Professional Survey (630 respondents) · Employee Turnover Analysis (1,470 employees, 16.12% attrition)
 
 ---
 
