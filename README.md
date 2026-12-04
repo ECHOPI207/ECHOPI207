@@ -4,11 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Genomes+meet+hospitals+here;Variant+pipelines+%E2%86%92+FHIR+reports;Encounters+%E2%86%92+calibrated+risk;Admissions+%E2%86%92+capacity+decisions;Every+number+reproducible)](https://git.io/typing-svg)
 
-**Assistant Lecturer — Health Informatics | Bioinformatics | Biomedical Data Science**
+**Health Informatics | Bioinformatics | Biomedical Data Science**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-5e17eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/)
-[![CV Health Informatics](https://img.shields.io/badge/CV-Health_Informatics-107C41?style=for-the-badge&logo=microsoftword&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf)
-[![CV Bioinformatics](https://img.shields.io/badge/CV-Bioinformatics-107C41?style=for-the-badge&logo=microsoftword&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mostafa-mohamed)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mohamed.Mostafa.req@gmail.com)
 [![Paper](https://img.shields.io/badge/Paper-BioTechnologia_2025-2dd4bf?style=for-the-badge&logo=googlescholar&logoColor=white)](https://doi.org/10.5114/bta/202470)
