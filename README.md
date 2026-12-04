@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Genomes+meet+hospitals+here;Variant+pipelines+%E2%86%92+FHIR+reports;Encounters+%E2%86%92+calibrated+risk;Admissions+%E2%86%92+capacity+decisions;Every+number+reproducible)](https://git.io/typing-svg)
 
-**Assistant Lecturer — Health Informatics | Bioinformatics | Biomedical Data Science** · Giza, Egypt
+**Assistant Lecturer — Health Informatics | Bioinformatics | Biomedical Data Science**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-5e17eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/)
 [![CV Health Informatics](https://img.shields.io/badge/CV-Health_Informatics-107C41?style=for-the-badge&logo=microsoftword&logoColor=white)](https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf)
