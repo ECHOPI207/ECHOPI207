@@ -38,7 +38,7 @@ Pathway profiles: [Health Informatics](https://echopi207.github.io/biomedical-in
 | **TBI Biomarker Structural Reanalysis** | Published study reproduced in code: 447 models rescored, 44 claims audited, GFAP burial reframed; ESMFold TM 0.974/0.955/0.481 | [repo](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis) |
 | **TBI Biomarker Proteomics Panel** | Two PRIDE datasets reanalysed confound-aware: the blood separation tracks extracranial injury, not TBI; in CSF GFAP decays with a half-life of ~2.9 days | [repo](https://github.com/ECHOPI207/tbi-biomarker-proteomics-panel) |
 
-**Research in progress:** VT-CARE-AP (ICU alarm prioritization) · AMP discovery via reinforcement learning
+**Also on GitHub:** [StarVac](https://github.com/ECHOPI207/Vacuum-Therapy-PIC) (PIC vacuum-therapy bench prototype) · research in progress: VT-CARE-AP, AMP Discovery via RL
 
 
 ---
