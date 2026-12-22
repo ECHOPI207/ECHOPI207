@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Rebuild assets/stats.svg from live numbers.
 
-Public repos and contributions come from the GitHub API; the project and paper
-counts are read out of README.md, so the card cannot drift from the table.
-Run it with no arguments; GITHUB_TOKEN is used when it is set.
+Public repos, the year's contributions and the current day streak come from the
+GitHub API; the project and paper counts are read out of README.md, so the card
+cannot drift from the table. Run it with no arguments; GITHUB_TOKEN is used
+when it is set.
 """
 from __future__ import annotations
 
@@ -37,14 +38,34 @@ def public_repos() -> int:
     return int(api(f"https://api.github.com/users/{USER}")["public_repos"])
 
 
-def contributions_last_year(fallback: int) -> int:
-    """Total contributions over the last year. Needs a token; keeps the
-    previous number if the query cannot run, so the card never shows zero."""
+def current_streak(days: list[dict]) -> int:
+    """Consecutive days ending today with at least one contribution. A day with
+    nothing yet today does not break the streak, the way streak cards count it.
+    The calendar covers one year, so a longer streak reads as that year."""
+    counts = [int(d["contributionCount"]) for d in days]
+    while counts and counts[-1] == 0:
+        counts.pop()
+        break  # only today may be empty; an earlier empty day ends the streak
+    streak = 0
+    for count in reversed(counts):
+        if count == 0:
+            break
+        streak += 1
+    return streak
+
+
+def contribution_stats(fallback_total: int, fallback_streak: int) -> tuple[int, int]:
+    """Total contributions over the last year and the current day streak.
+    Needs a token; keeps the previous numbers if the query cannot run, so the
+    card never drops to zero because of a failed call."""
     query = """
     query($login: String!) {
       user(login: $login) {
         contributionsCollection {
-          contributionCalendar { totalContributions }
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
+          }
         }
       }
     }"""
@@ -53,11 +74,13 @@ def contributions_last_year(fallback: int) -> int:
             "https://api.github.com/graphql",
             {"query": query, "variables": {"login": USER}},
         )
-        total = result["data"]["user"]["contributionsCollection"]
-        return int(total["contributionCalendar"]["totalContributions"])
+        calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
+        days.sort(key=lambda d: d["date"])
+        return int(calendar["totalContributions"]), current_streak(days)
     except (urllib.error.URLError, KeyError, TypeError, ValueError) as exc:
-        print(f"contributions: keeping {fallback} ({exc})", file=sys.stderr)
-        return fallback
+        print(f"contributions: keeping {fallback_total} and {fallback_streak} ({exc})", file=sys.stderr)
+        return fallback_total, fallback_streak
 
 
 def readme_counts() -> tuple[int, int]:
@@ -78,17 +101,17 @@ def current_value(label: str) -> int:
 
 
 def tile(index: int, value: int, label: str) -> str:
-    x = 30 + index * 285
-    mid = x + 127
+    x = 30 + index * 233          # 5 tiles of 208 with 25 between them
+    mid = x + 104
     begin = index * 0.2
     return (
         f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.8s" '
         f'begin="{begin:.1f}s" fill="freeze"/>\n'
-        f'<rect x="{x}" y="24" width="255" height="92" rx="14" fill="#171233" stroke="#241d47"/>\n'
+        f'<rect x="{x}" y="24" width="208" height="92" rx="14" fill="#171233" stroke="#241d47"/>\n'
         f'<text x="{mid}" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" '
         f'font-size="34" font-weight="800" fill="#ffffff">{value}</text>\n'
         f'<text x="{mid}" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" '
-        f'font-size="13" fill="#a49bc9">{label}</text></g>'
+        f'font-size="12" fill="#a49bc9">{label}</text></g>'
     )
 
 
@@ -97,9 +120,13 @@ def main() -> int:
     if projects == 0:
         print("no project rows found in README.md", file=sys.stderr)
         return 1
+    total, streak = contribution_stats(
+        current_value("Contributions"), current_value("Current streak")
+    )
     tiles = [
         (public_repos(), "Public repos"),
-        (contributions_last_year(current_value("Contributions")), "Contributions · last year"),
+        (total, "Contributions · last year"),
+        (streak, "Current streak · days"),
         (projects, "Executed projects"),
         (papers, "Peer-reviewed paper" if papers == 1 else "Peer-reviewed papers"),
     ]
