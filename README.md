@@ -25,9 +25,9 @@ Pathway profiles: [Health Informatics](https://echopi207.github.io/biomedical-in
 | Project | Headline result | Code |
 |---|---|---|
 | **Hospital KPI Dashboard** | Working 3-page dashboard on a Synthea population; ED 154.8/1,000 pt-yrs; top 5 patients = 50.9% of readmissions | [repo](https://github.com/ECHOPI207/hospital-kpi-dashboard) |
-| **Diabetes Readmission Analytics** | 99,340 encounters; each prior stay OR 1.31; transfers OR 2.67; two-field follow-up list | [repo](https://github.com/ECHOPI207/diabetes-readmission-analytics) |
-| **Readmission Prediction & Audit** | Patient-level split; gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38%; fairness-audited | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
-| **Clinical Database & SQL Analytics** | 53,346 Synthea encounters · 299,255 coded observations; two independent implementations agree; 15 queries + index optimization | [repo](https://github.com/ECHOPI207/clinical-database-sql) |
+| **Diabetes Readmission Analytics** | 99,340 encounters; each prior stay OR 1.31; transfers OR 2.67; two-field follow-up list | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
+| **Readmission Prediction & Audit** | Patient-level split; gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38%; fairness-audited. Holds the association analysis above as well, so both run from one command | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
+| **Clinical Database & SQL Analytics** | 53,346 Synthea encounters · 299,255 coded observations (268,891 LOINC); SQL and Python implementations cross-checked in the same run; 15 queries + index optimization | [repo](https://github.com/ECHOPI207/clinical-database-sql) |
 | **FHIR R4 Data Pipeline** | 3,591 resources parsed against the R4B models (96.6% Observations valid); ICU alarms → DetectedIssue bundle, round-trip verified | [repo](https://github.com/ECHOPI207/fhir-r4-data-pipeline) |
 | **Operations & Quality Intelligence** | Funnel plots + SPC + queueing simulation on synthetic admissions: +20% demand needs +150 beds | [repo](https://github.com/ECHOPI207/hospital-operations-quality) |
 | **Clinical NLP** | 4,966 public transcriptions; de-identification F1 0.917 on injected PHI; RxNorm-validated medication extraction | [repo](https://github.com/ECHOPI207/clinical-nlp-deidentification) |
@@ -47,7 +47,7 @@ Pathway profiles: [Health Informatics](https://echopi207.github.io/biomedical-in
 
 Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. **Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery.** *BioTechnologia* 2025;106(2):123–150. [DOI 10.5114/bta/202470](https://doi.org/10.5114/bta/202470) — indexed in PubMed Central.
 
-Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 phylogenetics, domains, AlphaFold/I-TASSER modeling (refinement TM-scores 0.79–0.99 across the three proteins), motifs & PTMs. Independently rescored in code: [tbi-biomarker-structural-reanalysis](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis)
+Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 phylogenetics, domains, AlphaFold/I-TASSER modeling, motifs & PTMs. Independently rescored in code, including the published refinement TM-scores of 0.79–0.99, which the evaluation table archived with the data does not reproduce: [tbi-biomarker-structural-reanalysis](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis)
 
 ---
 
