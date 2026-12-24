@@ -83,7 +83,7 @@ Structural bioinformatics of GFAP, S100B and UCHL-1: conserved regions, MEGA11 p
 - **2019–2024** — Demonstrator, October 6 University (Medical Informatics, Biostatistics, AI/Python)
 - **2024–2025** — Assistant Lecturer, Faculty of CS & AI, Al-Ryada University (RST)
 - **2025** — M.Sc. Genetic Engineering & Biotechnology — Bioinformatics (Databases), University of Sadat City; TBI paper published
-- **Now** — Second M.Sc. in Medical Informatics (thesis: VT-CARE-AP ICU alarm prioritization with FHIR reporting) + PhD studies; Health Informatics instructor
+- **Now** — Second M.Sc. in Biomedical Equipment Technology (Medical Informatics Specialization) (thesis: VT-CARE-AP ICU alarm prioritization with FHIR reporting) + PhD studies; Health Informatics instructor
 
 ## 🎓 Certifications
 
