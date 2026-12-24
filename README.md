@@ -24,7 +24,7 @@ Pathway profiles: [Health Informatics](https://echopi207.github.io/biomedical-in
 
 | Project | Headline result | Code |
 |---|---|---|
-| **Hospital KPI Dashboard** | Working 3-page dashboard on a Synthea population; ED 154.8/1,000 pt-yrs; top 5 patients = 50.9% of readmissions | [repo](https://github.com/ECHOPI207/hospital-kpi-dashboard) |
+| **Hospital KPI Dashboard** | Working 3-page dashboard on a Synthea population, every KPI defined in writing before it is charted; ED 154.8/1,000 pt-yrs; the top 5 patients hold 50.9% of readmissions, which is 5 of the 18 patients readmitted at all | [repo](https://github.com/ECHOPI207/hospital-kpi-dashboard) |
 | **Diabetes Readmission Analytics** | 99,340 encounters; each prior stay OR 1.31; transfers OR 2.67; two-field follow-up list | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
 | **Readmission Prediction & Audit** | Patient-level split; gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38%; fairness-audited. Holds the association analysis above as well, so both run from one command | [repo](https://github.com/ECHOPI207/readmission-prediction-audit) |
 | **Clinical Database & SQL Analytics** | 53,346 Synthea encounters · 299,255 coded observations (268,891 LOINC); SQL and Python implementations cross-checked in the same run; 15 queries + index optimization | [repo](https://github.com/ECHOPI207/clinical-database-sql) |
